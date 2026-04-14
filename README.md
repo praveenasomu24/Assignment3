@@ -1,13 +1,26 @@
 # Phone Orientation Estimator
 
+
 ## Project Overview
-This Android application estimates the orientation of a mobile device in real time using accelerometer and gyroscope sensors.
+This Android application estimates the orientation of a mobile device in real time using accelerometer and gyroscope sensors. It continuously reads sensor data and calculates orientation angles to determine the device position.
 
 ## Features
-- Real-time accelerometer data
-- Real-time gyroscope data
-- Pitch, Roll, Yaw calculation
-- Orientation detection (Upright, Tilted Left/Right, Face Up/Down, Flat)
+- Displays real-time accelerometer data (X, Y, Z)
+- Displays real-time gyroscope data (X, Y, Z)
+- Calculates orientation angles:
+  - Pitch
+  - Roll
+  - Yaw
+- Detects device orientation:
+  - Upright
+  - Tilted Left / Tilted Right
+  - Face Up
+  - Face Down
+  - Flat
+  - Unknown
+
+## Conclusion
+This application successfully demonstrates real-time sensor data processing and device orientation estimation. It shows how mobile sensors can be used to build interactive and responsive applications.
 
 ## Technologies Used
 - Java
