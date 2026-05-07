@@ -46,7 +46,7 @@ The application provides a simple interface with **Start Tracking** and **Stop T
 - Tracking status indicator
 - Location history section
 
-### 🛡️ Robustness
+### Robustness
 - Runtime permission handling
 - Graceful permission denial handling
 - Null safety for location data
