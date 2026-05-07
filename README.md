@@ -85,7 +85,7 @@ All test cases confirmed stable and expected behavior.
 - Active Location Tracking  
 - Saved Location History  
 
-##Conclusion
+## Conclusion
 
 The Location Logger application successfully demonstrates Android location services, background service handling, and local data persistence.
 
